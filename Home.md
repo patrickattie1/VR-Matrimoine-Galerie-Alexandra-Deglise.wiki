@@ -17,4 +17,4 @@ Les oeuvres présentes à l'intérieur de cette galerie sont accessibles en util
 - Un PC utilisant le système d'exploitation Windows (version desktop de type .exe);
 - Un Cyberith Virtualizer permettant littéralement de marcher à l'intérieur de la scène.
 
-
+![](https://github.com/patrickattie1/VR-Matrimoine-Galerie-Alexandra-Deglise/blob/master/PhotosRunningApp/Vignette3.png)
