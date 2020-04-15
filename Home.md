@@ -1,6 +1,6 @@
 VR-Matrimoine - MAAC, février 2020, Galerie Virtuelle d'Alexandra Déglise, projet Matrimoine-Afro-Américano-Caribéen (MAAC), avril 2020
 
-
+![](https://github.com/patrickattie1/VR-Matrimoine-Galerie-Alexandra-Deglise/blob/master/PhotosRunningApp/Screenshot%20(8).png)
 
 Le projet Matrimoine-Afro-Américano-Caribéen a pour objectif de présenter l'influence des femmes dans la production historique, culturelle et artistique de la Caraïbe, l'Afrique et l'Amérique, d'ou son nom Matrimoine Afro-Américano-Caribbéen ou MAAC.
 
